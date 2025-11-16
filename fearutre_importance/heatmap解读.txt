@@ -1,0 +1,6 @@
+1.speed_mph与serve_no强负相关，解读为serve的场数越多，体力消耗越大，因而发球速度下降。
+由于serve_no与speed_mph相比与其他特征相关性更大，删去serve_no
+2.set_no与point_no强相关，去除set_no
+3.games_no与games强相关，去除games_no
+4.point_no与sets强相关，去除point_no
+5.删除points_won

@@ -1,0 +1,12 @@
+丢弃match_id；
+将同一局的两个运动员拆分；
+elapsed_time改成距离比赛开始的秒数；
+score改为0，1，2，3，4（AD统一为4）；
+server改为bool,；
+point_victor改为bool,
+game_victor 是该运动员则为1，是对手则为-1，平局则为0；
+set_victor同上;
+winner_shot_type   F:1, B:2, NAN:0  ;
+serve_width: one_hot
+serve_depth ["NCTL","CTL","NAN"] : [-1,1,0];
+return_depth ["ND","D","NAN"] : [-1,1,0]
